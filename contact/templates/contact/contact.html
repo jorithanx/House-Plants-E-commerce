@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% load static %}
+{% load crispy_forms_tags %}
+
+{% block content %}
+<div class="container my-5">
+    <h2>Contact Us</h2>
+    <hr>
+    <form action="{% url 'contact_view' %}" method="POST" id="contact-form">
+        {% csrf_token %}
+        {{ form | crispy }}
+        <div class="my-2">
+            <button type="submit" class="btn btn-dark">Send Message  <i class="fas fa-paper-plane"></i></button>
+        </div>
+    </form>
+    
+    <h3 class="mt-5 text-center">Find Us On Social Media</h3>
+    <hr>
+    <div class="row" id="social-icons-contact">
+        <div class="col-12 social-icons-container">
+          {% block social %}
+              {% include 'social/includes/social_icons.html' %}
+          {% endblock %}
+        </div>
+    </div>
+</div>
+
+{% endblock %}
+
