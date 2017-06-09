@@ -62,3 +62,5 @@ def shopping_cart(request):
     }
 
     return context
+
+# hobby-session-4
