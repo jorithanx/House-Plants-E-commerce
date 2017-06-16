@@ -36,3 +36,5 @@ def contact_view(request):
 
 def contact_success(request):
     return HttpResponse('Success! Thank you for your message.')
+
+# hobby-session-8
