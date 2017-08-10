@@ -16,3 +16,5 @@ os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'hygge_houseplants.settings')
 application = get_asgi_application()
 
 # hobby-session-19
+
+# hobby-session-22
