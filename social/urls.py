@@ -7,3 +7,5 @@ urlpatterns = [
     path('add/', views.add_social_account, name="add_social_account"),
     path('add_icon/', views.add_icon, name="add_icon"),
 ]
+
+# hobby-session-48
