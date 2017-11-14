@@ -21,3 +21,5 @@ class Migration(migrations.Migration):
             new_name='street_address2',
         ),
     ]
+
+# hobby-session-56
