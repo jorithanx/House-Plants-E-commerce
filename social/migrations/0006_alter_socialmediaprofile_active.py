@@ -16,3 +16,5 @@ class Migration(migrations.Migration):
             field=models.BooleanField(),
         ),
     ]
+
+# hobby-session-71
