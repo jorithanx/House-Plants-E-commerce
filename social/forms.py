@@ -21,3 +21,5 @@ class SocialForm(forms.ModelForm):
         display_names = [(i.id, i.name) for i in icons]
 
         self.fields['icon'].choices = display_names
+
+# hobby-session-78
