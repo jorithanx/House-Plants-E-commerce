@@ -8,3 +8,5 @@ urlpatterns = [
     path('update/<item_id>/', views.update_cart_qty, name='update_cart_qty'),
     path('remove/<item_id>/', views.remove_from_cart, name='remove_from_cart'),
 ]
+
+# hobby-session-94
