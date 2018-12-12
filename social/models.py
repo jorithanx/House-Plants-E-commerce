@@ -20,3 +20,5 @@ class SocialMediaProfile(models.Model):
 
     def __str__(self):
         return self.name
+
+# hobby-session-148
