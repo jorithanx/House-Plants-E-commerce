@@ -32,3 +32,5 @@ class UserProfileForm(forms.ModelForm):
         for field in self.fields:
             self.fields[field].widget.attrs['class'] = 'form-control'
 # hobby-session-111
+
+# hobby-session-180
