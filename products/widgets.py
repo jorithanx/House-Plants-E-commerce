@@ -7,3 +7,4 @@ class CustomClearableFileInput(ClearableFileInput):
     clear_checkbox = _('Current Image')
     input_text = _('')
     template_name = 'products/custom_widget_templates/custom_clearable_file_input.html'
+# hobby-session-184
