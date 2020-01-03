@@ -6,3 +6,5 @@ class IndexConfig(AppConfig):
     name = 'index'
 
 # hobby-session-131
+
+# hobby-session-231
