@@ -102,3 +102,5 @@ class OrderLineItem(models.Model):
             return f'{self.product.name}-{self.variant.name}'
         else:
             return f'{self.product.name}'
+
+# hobby-session-233
