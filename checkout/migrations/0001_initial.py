@@ -50,3 +50,5 @@ class Migration(migrations.Migration):
 # hobby-session-2
 
 # hobby-session-158
+
+# hobby-session-236
