@@ -30,3 +30,5 @@ def profile(request):
         'form': form,
     }
     return render(request, template, context)
+
+# hobby-session-253
