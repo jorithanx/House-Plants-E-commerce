@@ -81,3 +81,5 @@ class Collection(models.Model):
 
     def __str__(self):
         return self.name
+
+# hobby-session-258
