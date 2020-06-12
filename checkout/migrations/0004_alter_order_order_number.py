@@ -16,3 +16,5 @@ class Migration(migrations.Migration):
             field=models.CharField(editable=False, max_length=25, unique=True),
         ),
     ]
+
+# hobby-session-261
