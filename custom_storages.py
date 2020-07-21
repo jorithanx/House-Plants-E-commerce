@@ -10,3 +10,5 @@ class MediaStorage(S3Boto3Storage):
     location = settings.MEDIAFILES_LOCATION
 
 # hobby-session-21
+
+# hobby-session-269
