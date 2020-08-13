@@ -9,3 +9,5 @@ def social(request):
         'icons': social_icons,
     }
     return context
+
+# hobby-session-277
