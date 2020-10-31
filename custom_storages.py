@@ -12,3 +12,5 @@ class MediaStorage(S3Boto3Storage):
 # hobby-session-21
 
 # hobby-session-269
+
+# hobby-session-293
