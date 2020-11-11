@@ -85,3 +85,5 @@ class VariantForm(forms.ModelForm):
         parent_product.widget.attrs['class'] = "d-none"
 
 # hobby-session-101
+
+# hobby-session-294
