@@ -8,3 +8,5 @@ class IndexConfig(AppConfig):
 # hobby-session-131
 
 # hobby-session-231
+
+# hobby-session-295
