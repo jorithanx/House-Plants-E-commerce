@@ -110,3 +110,5 @@ def add_icon(request):
         'form': form,
     }
     return render(request, template, context)
+
+# hobby-session-309
