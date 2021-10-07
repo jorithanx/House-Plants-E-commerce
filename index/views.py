@@ -8,3 +8,5 @@ def index(request):
     return render(request, 'index/index.html')
 
 # hobby-session-343
+
+# hobby-session-372
